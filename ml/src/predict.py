@@ -10,7 +10,7 @@ _rf = joblib.load(RAIZ / "ml/models/rf_model.pkl")
 _scaler = joblib.load(RAIZ / "ml/models/scaler.pkl")
 _mlp = keras.models.load_model(RAIZ / "ml/models/mlp_model.keras")
 
-_h = pd.read_csv(RAIZ / "data/clean/hourly_real.csv")
+_h = pd.read_csv(RAIZ / "data/hourly_real.csv")
 _dias = _h["sale_date"].nunique()
 _peso = _h.groupby("hour")["sale_date"].nunique() / _dias   # prob. de tener ventas a cada hora
 

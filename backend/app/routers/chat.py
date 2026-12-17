@@ -1,6 +1,4 @@
 import traceback
-from datetime import date
-
 from fastapi import APIRouter
 from pydantic import BaseModel
 
@@ -20,7 +18,6 @@ def chat(req: ChatRequest):
         from app.services.chat_service import ChatService  # el archivo de Persona C
 
         pedidos = queries.get_orders_df()
-        pedidos = pedidos[pedidos["sale_date"] != date(2026, 12, 15)]  # día incompleto
         servicio = ChatService(pedidos, queries.get_products_df())
         resultado = servicio.responder(req.message, req.history)
     except Exception:
