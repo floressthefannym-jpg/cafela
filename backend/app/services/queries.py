@@ -1,10 +1,14 @@
 import json
-from datetime import timedelta
+from datetime import date, timedelta
 
 import pandas as pd
 from sqlalchemy import text
 
 from app.db import get_engine
+
+
+# Días con datos incompletos: no cuentan en el dashboard ni en el chatbot.
+DIA_INCOMPLETO = date(2026, 12, 15)
 
 
 def a_json(df):
@@ -20,8 +24,8 @@ def _leer(sql, params=None):
 def get_orders_df(start=None, end=None, solo_completados=True):
     """Pedidos reales. Por defecto solo los 'Completado' (los que cuentan como venta)."""
     sql = ("select order_id, ordered_at, sale_date, hour, status, total_amount, discount, "
-           "amount_paid, payment_method, branch, is_synthetic from orders where 1=1")
-    params = {}
+           "amount_paid, payment_method, branch, is_synthetic from orders where sale_date <> :incompleto")
+    params = {"incompleto": DIA_INCOMPLETO}
     if solo_completados:
         sql += " and status = 'Completado'"
     if start:
@@ -64,7 +68,8 @@ def filters():
             text("select distinct category from product_monthly order by 1"))]
         fmin, fmax, sintetico = conn.execute(text(
             "select min(sale_date), max(sale_date), coalesce(bool_or(is_synthetic), false) "
-            "from orders")).one()
+            "from orders where sale_date <> :incompleto"),
+            {"incompleto": DIA_INCOMPLETO}).one()
     return {
         "products": productos,
         "categories": categorias,
