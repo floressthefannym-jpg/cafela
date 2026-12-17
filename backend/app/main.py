@@ -2,7 +2,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 
-from app.db import engine
+from app.db import get_engine
+from app.routers import mock
 
 app = FastAPI(title="Cafela API")
 
@@ -13,6 +14,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(mock.router)  # TEMPORAL: se quita cuando haya endpoints reales
+
 
 @app.get("/api/health")
 def health():
@@ -21,6 +24,6 @@ def health():
 
 @app.get("/api/health/db")
 def health_db():
-    with engine.connect() as conn:
+    with get_engine().connect() as conn:
         n = conn.execute(text("select count(*) from orders")).scalar()
     return {"status": "ok", "orders_rows": n}
