@@ -34,7 +34,7 @@ La encargada de Cafela tiene que decidir cuánto personal poner y cuánto produc
 
 ## 2. Los datos
 
-**Origen:** reportes reales de Cafela exportados en Excel (pedidos de 2025 y 2026, y ventas por producto por mes). No se usaron datos sintéticos para entrenar.
+**Origen:** reportes reales de Cafela exportados en Excel (pedidos de junio a diciembre de 2025 y de julio a diceimbre 2026 -sin contar las de noviembre de 2026, ya que no se realizaron registros-, y ventas por producto por mes). No se usaron datos sintéticos para entrenar.
 
 | Conjunto | Tamaño | Ubicación |
 |---|---|---|
