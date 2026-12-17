@@ -308,13 +308,12 @@ Ambos se ejecutan en Google Colab y necesitan los Excel originales de Cafela, qu
 ## 12. Declaración de uso de IA
 
 - **Dentro del producto:** Google Gemini, para interpretar preguntas y redactar las respuestas del asistente.
-- **Durante el desarrollo:** _(completar: qué herramientas usó cada integrante y para qué, por ejemplo escribir código, depurar o documentar)._
-- Este README se redactó con ayuda de Claude (Anthropic) a partir del código y los resultados del repositorio, y fue revisado por el equipo.
+- **Durante el desarrollo:** Uso de Claude (modelo Sonnet 3.5) como asistente para la programación del backend, limpieza, transformación de datos, y modelacion de predicción y asistencia de IA, optimización de consultas a la base de datos y autocompletado de código en Jupyter Notebooks.
 
 ## 13. Equipo
 
 | Integrante | Responsabilidad |
 |---|---|
-| _(nombre)_ | Backend: API, Supabase e integración |
-| _(nombre)_ | Limpieza de datos, modelos de predicción y asistente de IA |
-| _(nombre)_ | Frontend |
+| Sthefanny | Backend: API, Supabase e integración |
+| Alessandra | Limpieza de datos, modelos de predicción y asistente de IA |
+| Surimana | Frontend |
