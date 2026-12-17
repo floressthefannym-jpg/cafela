@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 
 from app.db import get_engine
-from app.routers import mock
+from app.routers import mock, upload
 
 app = FastAPI(title="Cafela API")
 
@@ -14,6 +14,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# El router real va ANTES del de prueba: si hay dos rutas iguales, gana la primera.
+app.include_router(upload.router)
 app.include_router(mock.router)  # TEMPORAL: se quita cuando haya endpoints reales
 
 
