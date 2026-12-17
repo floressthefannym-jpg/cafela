@@ -1,0 +1,7313 @@
+{
+ "note": "Pronóstico diario en Bs, referencial. Se calcula sumando predicciones por hora ponderadas; no supera a la línea base. is_event_day se acepta pero aún no cambia el valor (falta el calendario de eventos).",
+ "target": "daily_revenue_bs_expected",
+ "desde": "2026-01-01",
+ "hasta": "2027-12-31",
+ "features": [
+  "weekday_num",
+  "hour",
+  "month"
+ ],
+ "forecasts": {
+  "2026-01-01": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2026-01-02": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2026-01-03": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2026-01-04": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2026-01-05": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   }
+  },
+  "2026-01-06": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   }
+  },
+  "2026-01-07": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   }
+  },
+  "2026-01-08": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2026-01-09": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2026-01-10": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2026-01-11": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2026-01-12": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   }
+  },
+  "2026-01-13": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   }
+  },
+  "2026-01-14": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   }
+  },
+  "2026-01-15": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2026-01-16": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2026-01-17": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2026-01-18": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2026-01-19": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   }
+  },
+  "2026-01-20": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   }
+  },
+  "2026-01-21": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   }
+  },
+  "2026-01-22": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2026-01-23": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2026-01-24": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2026-01-25": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2026-01-26": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   }
+  },
+  "2026-01-27": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   }
+  },
+  "2026-01-28": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   }
+  },
+  "2026-01-29": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2026-01-30": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2026-01-31": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2026-02-01": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   }
+  },
+  "2026-02-02": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   }
+  },
+  "2026-02-03": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   }
+  },
+  "2026-02-04": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   }
+  },
+  "2026-02-05": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   }
+  },
+  "2026-02-06": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   }
+  },
+  "2026-02-07": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   }
+  },
+  "2026-02-08": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   }
+  },
+  "2026-02-09": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   }
+  },
+  "2026-02-10": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   }
+  },
+  "2026-02-11": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   }
+  },
+  "2026-02-12": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   }
+  },
+  "2026-02-13": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   }
+  },
+  "2026-02-14": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   }
+  },
+  "2026-02-15": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   }
+  },
+  "2026-02-16": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   }
+  },
+  "2026-02-17": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   }
+  },
+  "2026-02-18": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   }
+  },
+  "2026-02-19": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   }
+  },
+  "2026-02-20": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   }
+  },
+  "2026-02-21": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   }
+  },
+  "2026-02-22": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   }
+  },
+  "2026-02-23": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   }
+  },
+  "2026-02-24": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   }
+  },
+  "2026-02-25": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   }
+  },
+  "2026-02-26": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   }
+  },
+  "2026-02-27": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   }
+  },
+  "2026-02-28": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   }
+  },
+  "2026-03-01": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2026-03-02": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2026-03-03": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2026-03-04": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2026-03-05": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   }
+  },
+  "2026-03-06": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   }
+  },
+  "2026-03-07": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   }
+  },
+  "2026-03-08": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2026-03-09": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2026-03-10": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2026-03-11": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2026-03-12": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   }
+  },
+  "2026-03-13": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   }
+  },
+  "2026-03-14": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   }
+  },
+  "2026-03-15": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2026-03-16": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2026-03-17": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2026-03-18": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2026-03-19": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   }
+  },
+  "2026-03-20": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   }
+  },
+  "2026-03-21": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   }
+  },
+  "2026-03-22": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2026-03-23": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2026-03-24": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2026-03-25": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2026-03-26": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   }
+  },
+  "2026-03-27": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   }
+  },
+  "2026-03-28": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   }
+  },
+  "2026-03-29": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2026-03-30": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2026-03-31": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2026-04-01": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2026-04-02": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2026-04-03": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2026-04-04": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   }
+  },
+  "2026-04-05": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   }
+  },
+  "2026-04-06": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   }
+  },
+  "2026-04-07": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   }
+  },
+  "2026-04-08": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2026-04-09": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2026-04-10": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2026-04-11": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   }
+  },
+  "2026-04-12": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   }
+  },
+  "2026-04-13": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   }
+  },
+  "2026-04-14": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   }
+  },
+  "2026-04-15": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2026-04-16": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2026-04-17": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2026-04-18": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   }
+  },
+  "2026-04-19": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   }
+  },
+  "2026-04-20": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   }
+  },
+  "2026-04-21": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   }
+  },
+  "2026-04-22": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2026-04-23": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2026-04-24": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2026-04-25": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   }
+  },
+  "2026-04-26": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   }
+  },
+  "2026-04-27": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   }
+  },
+  "2026-04-28": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   }
+  },
+  "2026-04-29": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2026-04-30": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2026-05-01": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2026-05-02": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2026-05-03": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2026-05-04": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2026-05-05": {
+   "false": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   },
+   "true": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   }
+  },
+  "2026-05-06": {
+   "false": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   },
+   "true": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   }
+  },
+  "2026-05-07": {
+   "false": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   },
+   "true": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   }
+  },
+  "2026-05-08": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2026-05-09": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2026-05-10": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2026-05-11": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2026-05-12": {
+   "false": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   },
+   "true": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   }
+  },
+  "2026-05-13": {
+   "false": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   },
+   "true": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   }
+  },
+  "2026-05-14": {
+   "false": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   },
+   "true": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   }
+  },
+  "2026-05-15": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2026-05-16": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2026-05-17": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2026-05-18": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2026-05-19": {
+   "false": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   },
+   "true": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   }
+  },
+  "2026-05-20": {
+   "false": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   },
+   "true": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   }
+  },
+  "2026-05-21": {
+   "false": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   },
+   "true": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   }
+  },
+  "2026-05-22": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2026-05-23": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2026-05-24": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2026-05-25": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2026-05-26": {
+   "false": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   },
+   "true": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   }
+  },
+  "2026-05-27": {
+   "false": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   },
+   "true": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   }
+  },
+  "2026-05-28": {
+   "false": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   },
+   "true": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   }
+  },
+  "2026-05-29": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2026-05-30": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2026-05-31": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2026-06-01": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2026-06-02": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2026-06-03": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2026-06-04": {
+   "false": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   },
+   "true": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   }
+  },
+  "2026-06-05": {
+   "false": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   },
+   "true": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   }
+  },
+  "2026-06-06": {
+   "false": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   },
+   "true": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   }
+  },
+  "2026-06-07": {
+   "false": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   },
+   "true": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   }
+  },
+  "2026-06-08": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2026-06-09": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2026-06-10": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2026-06-11": {
+   "false": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   },
+   "true": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   }
+  },
+  "2026-06-12": {
+   "false": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   },
+   "true": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   }
+  },
+  "2026-06-13": {
+   "false": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   },
+   "true": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   }
+  },
+  "2026-06-14": {
+   "false": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   },
+   "true": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   }
+  },
+  "2026-06-15": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2026-06-16": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2026-06-17": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2026-06-18": {
+   "false": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   },
+   "true": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   }
+  },
+  "2026-06-19": {
+   "false": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   },
+   "true": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   }
+  },
+  "2026-06-20": {
+   "false": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   },
+   "true": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   }
+  },
+  "2026-06-21": {
+   "false": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   },
+   "true": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   }
+  },
+  "2026-06-22": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2026-06-23": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2026-06-24": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2026-06-25": {
+   "false": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   },
+   "true": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   }
+  },
+  "2026-06-26": {
+   "false": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   },
+   "true": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   }
+  },
+  "2026-06-27": {
+   "false": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   },
+   "true": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   }
+  },
+  "2026-06-28": {
+   "false": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   },
+   "true": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   }
+  },
+  "2026-06-29": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2026-06-30": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2026-07-01": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2026-07-02": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2026-07-03": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2026-07-04": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2026-07-05": {
+   "false": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   },
+   "true": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   }
+  },
+  "2026-07-06": {
+   "false": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   },
+   "true": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   }
+  },
+  "2026-07-07": {
+   "false": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   },
+   "true": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   }
+  },
+  "2026-07-08": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2026-07-09": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2026-07-10": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2026-07-11": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2026-07-12": {
+   "false": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   },
+   "true": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   }
+  },
+  "2026-07-13": {
+   "false": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   },
+   "true": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   }
+  },
+  "2026-07-14": {
+   "false": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   },
+   "true": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   }
+  },
+  "2026-07-15": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2026-07-16": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2026-07-17": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2026-07-18": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2026-07-19": {
+   "false": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   },
+   "true": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   }
+  },
+  "2026-07-20": {
+   "false": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   },
+   "true": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   }
+  },
+  "2026-07-21": {
+   "false": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   },
+   "true": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   }
+  },
+  "2026-07-22": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2026-07-23": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2026-07-24": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2026-07-25": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2026-07-26": {
+   "false": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   },
+   "true": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   }
+  },
+  "2026-07-27": {
+   "false": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   },
+   "true": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   }
+  },
+  "2026-07-28": {
+   "false": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   },
+   "true": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   }
+  },
+  "2026-07-29": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2026-07-30": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2026-07-31": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2026-08-01": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2026-08-02": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2026-08-03": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2026-08-04": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2026-08-05": {
+   "false": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   },
+   "true": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   }
+  },
+  "2026-08-06": {
+   "false": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   },
+   "true": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   }
+  },
+  "2026-08-07": {
+   "false": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   },
+   "true": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   }
+  },
+  "2026-08-08": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2026-08-09": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2026-08-10": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2026-08-11": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2026-08-12": {
+   "false": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   },
+   "true": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   }
+  },
+  "2026-08-13": {
+   "false": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   },
+   "true": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   }
+  },
+  "2026-08-14": {
+   "false": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   },
+   "true": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   }
+  },
+  "2026-08-15": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2026-08-16": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2026-08-17": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2026-08-18": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2026-08-19": {
+   "false": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   },
+   "true": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   }
+  },
+  "2026-08-20": {
+   "false": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   },
+   "true": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   }
+  },
+  "2026-08-21": {
+   "false": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   },
+   "true": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   }
+  },
+  "2026-08-22": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2026-08-23": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2026-08-24": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2026-08-25": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2026-08-26": {
+   "false": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   },
+   "true": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   }
+  },
+  "2026-08-27": {
+   "false": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   },
+   "true": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   }
+  },
+  "2026-08-28": {
+   "false": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   },
+   "true": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   }
+  },
+  "2026-08-29": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2026-08-30": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2026-08-31": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2026-09-01": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2026-09-02": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2026-09-03": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2026-09-04": {
+   "false": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   },
+   "true": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   }
+  },
+  "2026-09-05": {
+   "false": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   },
+   "true": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   }
+  },
+  "2026-09-06": {
+   "false": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   },
+   "true": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   }
+  },
+  "2026-09-07": {
+   "false": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   },
+   "true": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   }
+  },
+  "2026-09-08": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2026-09-09": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2026-09-10": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2026-09-11": {
+   "false": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   },
+   "true": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   }
+  },
+  "2026-09-12": {
+   "false": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   },
+   "true": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   }
+  },
+  "2026-09-13": {
+   "false": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   },
+   "true": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   }
+  },
+  "2026-09-14": {
+   "false": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   },
+   "true": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   }
+  },
+  "2026-09-15": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2026-09-16": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2026-09-17": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2026-09-18": {
+   "false": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   },
+   "true": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   }
+  },
+  "2026-09-19": {
+   "false": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   },
+   "true": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   }
+  },
+  "2026-09-20": {
+   "false": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   },
+   "true": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   }
+  },
+  "2026-09-21": {
+   "false": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   },
+   "true": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   }
+  },
+  "2026-09-22": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2026-09-23": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2026-09-24": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2026-09-25": {
+   "false": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   },
+   "true": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   }
+  },
+  "2026-09-26": {
+   "false": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   },
+   "true": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   }
+  },
+  "2026-09-27": {
+   "false": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   },
+   "true": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   }
+  },
+  "2026-09-28": {
+   "false": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   },
+   "true": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   }
+  },
+  "2026-09-29": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2026-09-30": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2026-10-01": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2026-10-02": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2026-10-03": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2026-10-04": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2026-10-05": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   }
+  },
+  "2026-10-06": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   }
+  },
+  "2026-10-07": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   }
+  },
+  "2026-10-08": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2026-10-09": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2026-10-10": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2026-10-11": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2026-10-12": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   }
+  },
+  "2026-10-13": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   }
+  },
+  "2026-10-14": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   }
+  },
+  "2026-10-15": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2026-10-16": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2026-10-17": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2026-10-18": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2026-10-19": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   }
+  },
+  "2026-10-20": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   }
+  },
+  "2026-10-21": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   }
+  },
+  "2026-10-22": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2026-10-23": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2026-10-24": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2026-10-25": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2026-10-26": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   }
+  },
+  "2026-10-27": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   }
+  },
+  "2026-10-28": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   }
+  },
+  "2026-10-29": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2026-10-30": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2026-10-31": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2026-11-01": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2026-11-02": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2026-11-03": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2026-11-04": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   }
+  },
+  "2026-11-05": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   }
+  },
+  "2026-11-06": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   }
+  },
+  "2026-11-07": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   }
+  },
+  "2026-11-08": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2026-11-09": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2026-11-10": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2026-11-11": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   }
+  },
+  "2026-11-12": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   }
+  },
+  "2026-11-13": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   }
+  },
+  "2026-11-14": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   }
+  },
+  "2026-11-15": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2026-11-16": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2026-11-17": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2026-11-18": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   }
+  },
+  "2026-11-19": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   }
+  },
+  "2026-11-20": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   }
+  },
+  "2026-11-21": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   }
+  },
+  "2026-11-22": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2026-11-23": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2026-11-24": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2026-11-25": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   }
+  },
+  "2026-11-26": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   }
+  },
+  "2026-11-27": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   }
+  },
+  "2026-11-28": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   }
+  },
+  "2026-11-29": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2026-11-30": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2026-12-01": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2026-12-02": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2026-12-03": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2026-12-04": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  },
+  "2026-12-05": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   }
+  },
+  "2026-12-06": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   }
+  },
+  "2026-12-07": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   }
+  },
+  "2026-12-08": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2026-12-09": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2026-12-10": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2026-12-11": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  },
+  "2026-12-12": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   }
+  },
+  "2026-12-13": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   }
+  },
+  "2026-12-14": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   }
+  },
+  "2026-12-15": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2026-12-16": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2026-12-17": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2026-12-18": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  },
+  "2026-12-19": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   }
+  },
+  "2026-12-20": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   }
+  },
+  "2026-12-21": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   }
+  },
+  "2026-12-22": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2026-12-23": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2026-12-24": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2026-12-25": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  },
+  "2026-12-26": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   }
+  },
+  "2026-12-27": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   }
+  },
+  "2026-12-28": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   }
+  },
+  "2026-12-29": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2026-12-30": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2026-12-31": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2027-01-01": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2027-01-02": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2027-01-03": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2027-01-04": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   }
+  },
+  "2027-01-05": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   }
+  },
+  "2027-01-06": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   }
+  },
+  "2027-01-07": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2027-01-08": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2027-01-09": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2027-01-10": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2027-01-11": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   }
+  },
+  "2027-01-12": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   }
+  },
+  "2027-01-13": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   }
+  },
+  "2027-01-14": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2027-01-15": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2027-01-16": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2027-01-17": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2027-01-18": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   }
+  },
+  "2027-01-19": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   }
+  },
+  "2027-01-20": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   }
+  },
+  "2027-01-21": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2027-01-22": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2027-01-23": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2027-01-24": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2027-01-25": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 406.2
+   }
+  },
+  "2027-01-26": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 405.61
+   }
+  },
+  "2027-01-27": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 411.25
+   }
+  },
+  "2027-01-28": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 421.93
+   }
+  },
+  "2027-01-29": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 435.93
+   }
+  },
+  "2027-01-30": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 451.6
+   }
+  },
+  "2027-01-31": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 468.65
+   }
+  },
+  "2027-02-01": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   }
+  },
+  "2027-02-02": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   }
+  },
+  "2027-02-03": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   }
+  },
+  "2027-02-04": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   }
+  },
+  "2027-02-05": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   }
+  },
+  "2027-02-06": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   }
+  },
+  "2027-02-07": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   }
+  },
+  "2027-02-08": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   }
+  },
+  "2027-02-09": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   }
+  },
+  "2027-02-10": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   }
+  },
+  "2027-02-11": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   }
+  },
+  "2027-02-12": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   }
+  },
+  "2027-02-13": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   }
+  },
+  "2027-02-14": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   }
+  },
+  "2027-02-15": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   }
+  },
+  "2027-02-16": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   }
+  },
+  "2027-02-17": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   }
+  },
+  "2027-02-18": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   }
+  },
+  "2027-02-19": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   }
+  },
+  "2027-02-20": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   }
+  },
+  "2027-02-21": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   }
+  },
+  "2027-02-22": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 367.94
+   }
+  },
+  "2027-02-23": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 361.85
+   }
+  },
+  "2027-02-24": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 364.7
+   }
+  },
+  "2027-02-25": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 373.93
+   }
+  },
+  "2027-02-26": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 387.73
+   }
+  },
+  "2027-02-27": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 404.12
+   }
+  },
+  "2027-02-28": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 422.49
+   }
+  },
+  "2027-03-01": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2027-03-02": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2027-03-03": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2027-03-04": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   }
+  },
+  "2027-03-05": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   }
+  },
+  "2027-03-06": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   }
+  },
+  "2027-03-07": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2027-03-08": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2027-03-09": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2027-03-10": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2027-03-11": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   }
+  },
+  "2027-03-12": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   }
+  },
+  "2027-03-13": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   }
+  },
+  "2027-03-14": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2027-03-15": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2027-03-16": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2027-03-17": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2027-03-18": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   }
+  },
+  "2027-03-19": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   }
+  },
+  "2027-03-20": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   }
+  },
+  "2027-03-21": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2027-03-22": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2027-03-23": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2027-03-24": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2027-03-25": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 329.97
+   }
+  },
+  "2027-03-26": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 342.97
+   }
+  },
+  "2027-03-27": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 359.75
+   }
+  },
+  "2027-03-28": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 379.22
+   }
+  },
+  "2027-03-29": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 340.8
+   }
+  },
+  "2027-03-30": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 326.54
+   }
+  },
+  "2027-03-31": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 323.34
+   }
+  },
+  "2027-04-01": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2027-04-02": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2027-04-03": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   }
+  },
+  "2027-04-04": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   }
+  },
+  "2027-04-05": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   }
+  },
+  "2027-04-06": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   }
+  },
+  "2027-04-07": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2027-04-08": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2027-04-09": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2027-04-10": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   }
+  },
+  "2027-04-11": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   }
+  },
+  "2027-04-12": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   }
+  },
+  "2027-04-13": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   }
+  },
+  "2027-04-14": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2027-04-15": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2027-04-16": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2027-04-17": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   }
+  },
+  "2027-04-18": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   }
+  },
+  "2027-04-19": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   }
+  },
+  "2027-04-20": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   }
+  },
+  "2027-04-21": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2027-04-22": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2027-04-23": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2027-04-24": {
+   "false": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   },
+   "true": {
+    "rf_prediction": 366.99,
+    "mlp_prediction": 320.6
+   }
+  },
+  "2027-04-25": {
+   "false": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   },
+   "true": {
+    "rf_prediction": 397.04,
+    "mlp_prediction": 340.42
+   }
+  },
+  "2027-04-26": {
+   "false": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   },
+   "true": {
+    "rf_prediction": 226.32,
+    "mlp_prediction": 328.39
+   }
+  },
+  "2027-04-27": {
+   "false": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   },
+   "true": {
+    "rf_prediction": 219.99,
+    "mlp_prediction": 305.3
+   }
+  },
+  "2027-04-28": {
+   "false": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   },
+   "true": {
+    "rf_prediction": 223.45,
+    "mlp_prediction": 293.8
+   }
+  },
+  "2027-04-29": {
+   "false": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   },
+   "true": {
+    "rf_prediction": 305.87,
+    "mlp_prediction": 293.99
+   }
+  },
+  "2027-04-30": {
+   "false": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   },
+   "true": {
+    "rf_prediction": 332.76,
+    "mlp_prediction": 304.3
+   }
+  },
+  "2027-05-01": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2027-05-02": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2027-05-03": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2027-05-04": {
+   "false": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   },
+   "true": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   }
+  },
+  "2027-05-05": {
+   "false": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   },
+   "true": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   }
+  },
+  "2027-05-06": {
+   "false": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   },
+   "true": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   }
+  },
+  "2027-05-07": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2027-05-08": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2027-05-09": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2027-05-10": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2027-05-11": {
+   "false": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   },
+   "true": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   }
+  },
+  "2027-05-12": {
+   "false": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   },
+   "true": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   }
+  },
+  "2027-05-13": {
+   "false": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   },
+   "true": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   }
+  },
+  "2027-05-14": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2027-05-15": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2027-05-16": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2027-05-17": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2027-05-18": {
+   "false": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   },
+   "true": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   }
+  },
+  "2027-05-19": {
+   "false": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   },
+   "true": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   }
+  },
+  "2027-05-20": {
+   "false": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   },
+   "true": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   }
+  },
+  "2027-05-21": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2027-05-22": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2027-05-23": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2027-05-24": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2027-05-25": {
+   "false": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   },
+   "true": {
+    "rf_prediction": 201.84,
+    "mlp_prediction": 301.59
+   }
+  },
+  "2027-05-26": {
+   "false": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   },
+   "true": {
+    "rf_prediction": 205.32,
+    "mlp_prediction": 281.35
+   }
+  },
+  "2027-05-27": {
+   "false": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   },
+   "true": {
+    "rf_prediction": 282.59,
+    "mlp_prediction": 273.38
+   }
+  },
+  "2027-05-28": {
+   "false": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   },
+   "true": {
+    "rf_prediction": 291.95,
+    "mlp_prediction": 277.51
+   }
+  },
+  "2027-05-29": {
+   "false": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   },
+   "true": {
+    "rf_prediction": 315.4,
+    "mlp_prediction": 290.52
+   }
+  },
+  "2027-05-30": {
+   "false": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   },
+   "true": {
+    "rf_prediction": 430.85,
+    "mlp_prediction": 309.31
+   }
+  },
+  "2027-05-31": {
+   "false": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   },
+   "true": {
+    "rf_prediction": 208.17,
+    "mlp_prediction": 332.07
+   }
+  },
+  "2027-06-01": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2027-06-02": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2027-06-03": {
+   "false": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   },
+   "true": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   }
+  },
+  "2027-06-04": {
+   "false": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   },
+   "true": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   }
+  },
+  "2027-06-05": {
+   "false": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   },
+   "true": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   }
+  },
+  "2027-06-06": {
+   "false": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   },
+   "true": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   }
+  },
+  "2027-06-07": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2027-06-08": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2027-06-09": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2027-06-10": {
+   "false": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   },
+   "true": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   }
+  },
+  "2027-06-11": {
+   "false": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   },
+   "true": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   }
+  },
+  "2027-06-12": {
+   "false": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   },
+   "true": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   }
+  },
+  "2027-06-13": {
+   "false": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   },
+   "true": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   }
+  },
+  "2027-06-14": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2027-06-15": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2027-06-16": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2027-06-17": {
+   "false": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   },
+   "true": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   }
+  },
+  "2027-06-18": {
+   "false": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   },
+   "true": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   }
+  },
+  "2027-06-19": {
+   "false": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   },
+   "true": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   }
+  },
+  "2027-06-20": {
+   "false": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   },
+   "true": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   }
+  },
+  "2027-06-21": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2027-06-22": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2027-06-23": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2027-06-24": {
+   "false": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   },
+   "true": {
+    "rf_prediction": 239.55,
+    "mlp_prediction": 275.19
+   }
+  },
+  "2027-06-25": {
+   "false": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   },
+   "true": {
+    "rf_prediction": 268.46,
+    "mlp_prediction": 270.18
+   }
+  },
+  "2027-06-26": {
+   "false": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   },
+   "true": {
+    "rf_prediction": 391.41,
+    "mlp_prediction": 277.02
+   }
+  },
+  "2027-06-27": {
+   "false": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   },
+   "true": {
+    "rf_prediction": 230.25,
+    "mlp_prediction": 291.9
+   }
+  },
+  "2027-06-28": {
+   "false": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   },
+   "true": {
+    "rf_prediction": 179.07,
+    "mlp_prediction": 354.29
+   }
+  },
+  "2027-06-29": {
+   "false": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   },
+   "true": {
+    "rf_prediction": 169.16,
+    "mlp_prediction": 319.09
+   }
+  },
+  "2027-06-30": {
+   "false": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   },
+   "true": {
+    "rf_prediction": 172.74,
+    "mlp_prediction": 291.81
+   }
+  },
+  "2027-07-01": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2027-07-02": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2027-07-03": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2027-07-04": {
+   "false": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   },
+   "true": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   }
+  },
+  "2027-07-05": {
+   "false": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   },
+   "true": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   }
+  },
+  "2027-07-06": {
+   "false": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   },
+   "true": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   }
+  },
+  "2027-07-07": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2027-07-08": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2027-07-09": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2027-07-10": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2027-07-11": {
+   "false": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   },
+   "true": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   }
+  },
+  "2027-07-12": {
+   "false": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   },
+   "true": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   }
+  },
+  "2027-07-13": {
+   "false": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   },
+   "true": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   }
+  },
+  "2027-07-14": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2027-07-15": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2027-07-16": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2027-07-17": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2027-07-18": {
+   "false": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   },
+   "true": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   }
+  },
+  "2027-07-19": {
+   "false": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   },
+   "true": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   }
+  },
+  "2027-07-20": {
+   "false": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   },
+   "true": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   }
+  },
+  "2027-07-21": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2027-07-22": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2027-07-23": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2027-07-24": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2027-07-25": {
+   "false": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   },
+   "true": {
+    "rf_prediction": 647.19,
+    "mlp_prediction": 298.47
+   }
+  },
+  "2027-07-26": {
+   "false": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   },
+   "true": {
+    "rf_prediction": 474.93,
+    "mlp_prediction": 389.35
+   }
+  },
+  "2027-07-27": {
+   "false": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   },
+   "true": {
+    "rf_prediction": 511.08,
+    "mlp_prediction": 353.24
+   }
+  },
+  "2027-07-28": {
+   "false": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   },
+   "true": {
+    "rf_prediction": 727.06,
+    "mlp_prediction": 322.22
+   }
+  },
+  "2027-07-29": {
+   "false": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   },
+   "true": {
+    "rf_prediction": 943.03,
+    "mlp_prediction": 300.9
+   }
+  },
+  "2027-07-30": {
+   "false": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   },
+   "true": {
+    "rf_prediction": 687.51,
+    "mlp_prediction": 289.44
+   }
+  },
+  "2027-07-31": {
+   "false": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   },
+   "true": {
+    "rf_prediction": 725.75,
+    "mlp_prediction": 288.9
+   }
+  },
+  "2027-08-01": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2027-08-02": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2027-08-03": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2027-08-04": {
+   "false": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   },
+   "true": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   }
+  },
+  "2027-08-05": {
+   "false": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   },
+   "true": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   }
+  },
+  "2027-08-06": {
+   "false": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   },
+   "true": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   }
+  },
+  "2027-08-07": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2027-08-08": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2027-08-09": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2027-08-10": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2027-08-11": {
+   "false": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   },
+   "true": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   }
+  },
+  "2027-08-12": {
+   "false": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   },
+   "true": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   }
+  },
+  "2027-08-13": {
+   "false": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   },
+   "true": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   }
+  },
+  "2027-08-14": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2027-08-15": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2027-08-16": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2027-08-17": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2027-08-18": {
+   "false": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   },
+   "true": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   }
+  },
+  "2027-08-19": {
+   "false": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   },
+   "true": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   }
+  },
+  "2027-08-20": {
+   "false": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   },
+   "true": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   }
+  },
+  "2027-08-21": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2027-08-22": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2027-08-23": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2027-08-24": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2027-08-25": {
+   "false": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   },
+   "true": {
+    "rf_prediction": 468.15,
+    "mlp_prediction": 367.35
+   }
+  },
+  "2027-08-26": {
+   "false": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   },
+   "true": {
+    "rf_prediction": 422.96,
+    "mlp_prediction": 343.94
+   }
+  },
+  "2027-08-27": {
+   "false": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   },
+   "true": {
+    "rf_prediction": 373.67,
+    "mlp_prediction": 331.23
+   }
+  },
+  "2027-08-28": {
+   "false": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   },
+   "true": {
+    "rf_prediction": 296.36,
+    "mlp_prediction": 328.54
+   }
+  },
+  "2027-08-29": {
+   "false": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   },
+   "true": {
+    "rf_prediction": 340.1,
+    "mlp_prediction": 334.7
+   }
+  },
+  "2027-08-30": {
+   "false": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   },
+   "true": {
+    "rf_prediction": 435.79,
+    "mlp_prediction": 432.81
+   }
+  },
+  "2027-08-31": {
+   "false": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   },
+   "true": {
+    "rf_prediction": 437.95,
+    "mlp_prediction": 397.97
+   }
+  },
+  "2027-09-01": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2027-09-02": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2027-09-03": {
+   "false": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   },
+   "true": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   }
+  },
+  "2027-09-04": {
+   "false": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   },
+   "true": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   }
+  },
+  "2027-09-05": {
+   "false": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   },
+   "true": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   }
+  },
+  "2027-09-06": {
+   "false": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   },
+   "true": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   }
+  },
+  "2027-09-07": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2027-09-08": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2027-09-09": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2027-09-10": {
+   "false": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   },
+   "true": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   }
+  },
+  "2027-09-11": {
+   "false": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   },
+   "true": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   }
+  },
+  "2027-09-12": {
+   "false": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   },
+   "true": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   }
+  },
+  "2027-09-13": {
+   "false": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   },
+   "true": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   }
+  },
+  "2027-09-14": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2027-09-15": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2027-09-16": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2027-09-17": {
+   "false": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   },
+   "true": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   }
+  },
+  "2027-09-18": {
+   "false": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   },
+   "true": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   }
+  },
+  "2027-09-19": {
+   "false": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   },
+   "true": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   }
+  },
+  "2027-09-20": {
+   "false": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   },
+   "true": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   }
+  },
+  "2027-09-21": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2027-09-22": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2027-09-23": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2027-09-24": {
+   "false": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   },
+   "true": {
+    "rf_prediction": 432.04,
+    "mlp_prediction": 394.3
+   }
+  },
+  "2027-09-25": {
+   "false": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   },
+   "true": {
+    "rf_prediction": 369.46,
+    "mlp_prediction": 389.17
+   }
+  },
+  "2027-09-26": {
+   "false": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   },
+   "true": {
+    "rf_prediction": 379.32,
+    "mlp_prediction": 390.26
+   }
+  },
+  "2027-09-27": {
+   "false": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   },
+   "true": {
+    "rf_prediction": 478.26,
+    "mlp_prediction": 485.0
+   }
+  },
+  "2027-09-28": {
+   "false": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   },
+   "true": {
+    "rf_prediction": 480.59,
+    "mlp_prediction": 453.28
+   }
+  },
+  "2027-09-29": {
+   "false": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   },
+   "true": {
+    "rf_prediction": 499.29,
+    "mlp_prediction": 427.42
+   }
+  },
+  "2027-09-30": {
+   "false": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   },
+   "true": {
+    "rf_prediction": 447.98,
+    "mlp_prediction": 407.42
+   }
+  },
+  "2027-10-01": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2027-10-02": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2027-10-03": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2027-10-04": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   }
+  },
+  "2027-10-05": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   }
+  },
+  "2027-10-06": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   }
+  },
+  "2027-10-07": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2027-10-08": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2027-10-09": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2027-10-10": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2027-10-11": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   }
+  },
+  "2027-10-12": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   }
+  },
+  "2027-10-13": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   }
+  },
+  "2027-10-14": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2027-10-15": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2027-10-16": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2027-10-17": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2027-10-18": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   }
+  },
+  "2027-10-19": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   }
+  },
+  "2027-10-20": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   }
+  },
+  "2027-10-21": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2027-10-22": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2027-10-23": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2027-10-24": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2027-10-25": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 550.89
+   }
+  },
+  "2027-10-26": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 524.95
+   }
+  },
+  "2027-10-27": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 501.49
+   }
+  },
+  "2027-10-28": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 482.13
+   }
+  },
+  "2027-10-29": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 468.75
+   }
+  },
+  "2027-10-30": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 461.01
+   }
+  },
+  "2027-10-31": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 458.74
+   }
+  },
+  "2027-11-01": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2027-11-02": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2027-11-03": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   }
+  },
+  "2027-11-04": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   }
+  },
+  "2027-11-05": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   }
+  },
+  "2027-11-06": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   }
+  },
+  "2027-11-07": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2027-11-08": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2027-11-09": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2027-11-10": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   }
+  },
+  "2027-11-11": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   }
+  },
+  "2027-11-12": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   }
+  },
+  "2027-11-13": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   }
+  },
+  "2027-11-14": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2027-11-15": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2027-11-16": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2027-11-17": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   }
+  },
+  "2027-11-18": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   }
+  },
+  "2027-11-19": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   }
+  },
+  "2027-11-20": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   }
+  },
+  "2027-11-21": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2027-11-22": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2027-11-23": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2027-11-24": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 582.0
+   }
+  },
+  "2027-11-25": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 563.45
+   }
+  },
+  "2027-11-26": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 549.34
+   }
+  },
+  "2027-11-27": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 539.74
+   }
+  },
+  "2027-11-28": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 534.52
+   }
+  },
+  "2027-11-29": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 627.16
+   }
+  },
+  "2027-11-30": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 603.62
+   }
+  },
+  "2027-12-01": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2027-12-02": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2027-12-03": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  },
+  "2027-12-04": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   }
+  },
+  "2027-12-05": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   }
+  },
+  "2027-12-06": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   }
+  },
+  "2027-12-07": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2027-12-08": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2027-12-09": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2027-12-10": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  },
+  "2027-12-11": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   }
+  },
+  "2027-12-12": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   }
+  },
+  "2027-12-13": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   }
+  },
+  "2027-12-14": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2027-12-15": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2027-12-16": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2027-12-17": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  },
+  "2027-12-18": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   }
+  },
+  "2027-12-19": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   }
+  },
+  "2027-12-20": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   }
+  },
+  "2027-12-21": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2027-12-22": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2027-12-23": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2027-12-24": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  },
+  "2027-12-25": {
+   "false": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   },
+   "true": {
+    "rf_prediction": 265.4,
+    "mlp_prediction": 622.0
+   }
+  },
+  "2027-12-26": {
+   "false": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   },
+   "true": {
+    "rf_prediction": 278.55,
+    "mlp_prediction": 615.0
+   }
+  },
+  "2027-12-27": {
+   "false": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   },
+   "true": {
+    "rf_prediction": 473.27,
+    "mlp_prediction": 708.33
+   }
+  },
+  "2027-12-28": {
+   "false": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   },
+   "true": {
+    "rf_prediction": 475.6,
+    "mlp_prediction": 686.5
+   }
+  },
+  "2027-12-29": {
+   "false": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   },
+   "true": {
+    "rf_prediction": 493.83,
+    "mlp_prediction": 665.89
+   }
+  },
+  "2027-12-30": {
+   "false": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   },
+   "true": {
+    "rf_prediction": 395.74,
+    "mlp_prediction": 647.55
+   }
+  },
+  "2027-12-31": {
+   "false": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   },
+   "true": {
+    "rf_prediction": 362.27,
+    "mlp_prediction": 632.79
+   }
+  }
+ }
+}
